@@ -1,0 +1,15 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Cupertino"
+            }
+        ],
+        "Description": "Original macOS-style look and feel (dark)",
+        "Id": "org.cupertino.dark.desktop",
+        "License": "GPL-3.0-or-later",
+        "Name": "Cupertino Dark",
+        "Version": "1.0"
+    }
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="353" viewBox="0 0 24 353">
+<defs>
+
+</defs>
+<g id="normal"><rect x="0" y="0" width="22" height="22" fill="none"/><circle cx="11" cy="11" r="10.75" fill="#FFFFFF"/><circle cx="11" cy="11" r="10.75" fill="none" stroke="#D0D3D9" stroke-opacity="1" stroke-width="0.5" stroke-linecap="butt"/></g>
+<g id="hover"><rect x="0" y="23" width="22" height="22" fill="none"/><circle cx="11" cy="34" r="10.75" fill="#F7F8FA"/><circle cx="11" cy="34" r="10.75" fill="none" stroke="#D0D3D9" stroke-opacity="1" stroke-width="0.5" stroke-linecap="butt"/></g>
+<g id="pressed"><rect x="0" y="46" width="22" height="22" fill="none"/><circle cx="11" cy="57" r="10.75" fill="#E7E9ED"/><circle cx="11" cy="57" r="10.75" fill="none" stroke="#D0D3D9" stroke-opacity="1" stroke-width="0.5" stroke-linecap="butt"/></g>
+<g id="focus"><rect x="0" y="69" width="22" height="22" fill="none"/><circle cx="11" cy="80" r="10" fill="#FFFFFF"/><circle cx="11" cy="80" r="10" fill="none" stroke="#2F6FEB" stroke-opacity="0.45" stroke-width="2" stroke-linecap="butt"/></g>
+<g id="16-16-normal"><rect x="0" y="92" width="16" height="16" fill="none"/><circle cx="8" cy="100" r="7.75" fill="#FFFFFF"/><circle cx="8" cy="100" r="7.75" fill="none" stroke="#D0D3D9" stroke-opacity="1" stroke-width="0.5" stroke-linecap="butt"/></g>
+<g id="16-16-hover"><rect x="0" y="109" width="16" height="16" fill="none"/><circle cx="8" cy="117" r="7.75" fill="#F7F8FA"/><circle cx="8" cy="117" r="7.75" fill="none" stroke="#D0D3D9" stroke-opacity="1" stroke-width="0.5" stroke-linecap="butt"/></g>
+<g id="16-16-pressed"><rect x="0" y="126" width="16" height="16" fill="none"/><circle cx="8" cy="134" r="7.75" fill="#E7E9ED"/><circle cx="8" cy="134" r="7.75" fill="none" stroke="#D0D3D9" stroke-opacity="1" stroke-width="0.5" stroke-linecap="butt"/></g>
+<g id="16-16-focus"><rect x="0" y="143" width="16" height="16" fill="none"/><circle cx="8" cy="151" r="7" fill="#FFFFFF"/><circle cx="8" cy="151" r="7" fill="none" stroke="#2F6FEB" stroke-opacity="0.45" stroke-width="2" stroke-linecap="butt"/></g>
+<g id="22-22-normal"><rect x="0" y="160" width="22" height="22" fill="none"/><circle cx="11" cy="171" r="10.75" fill="#FFFFFF"/><circle cx="11" cy="171" r="10.75" fill="none" stroke="#D0D3D9" stroke-opacity="1" stroke-width="0.5" stroke-linecap="butt"/></g>
+<g id="22-22-hover"><rect x="0" y="183" width="22" height="22" fill="none"/><circle cx="11" cy="194" r="10.75" fill="#F7F8FA"/><circle cx="11" cy="194" r="10.75" fill="none" stroke="#D0D3D9" stroke-opacity="1" stroke-width="0.5" stroke-linecap="butt"/></g>
+<g id="22-22-pressed"><rect x="0" y="206" width="22" height="22" fill="none"/><circle cx="11" cy="217" r="10.75" fill="#E7E9ED"/><circle cx="11" cy="217" r="10.75" fill="none" stroke="#D0D3D9" stroke-opacity="1" stroke-width="0.5" stroke-linecap="butt"/></g>
+<g id="22-22-focus"><rect x="0" y="229" width="22" height="22" fill="none"/><circle cx="11" cy="240" r="10" fill="#FFFFFF"/><circle cx="11" cy="240" r="10" fill="none" stroke="#2F6FEB" stroke-opacity="0.45" stroke-width="2" stroke-linecap="butt"/></g>
+<g id="24-24-normal"><rect x="0" y="252" width="24" height="24" fill="none"/><circle cx="12" cy="264" r="11.75" fill="#FFFFFF"/><circle cx="12" cy="264" r="11.75" fill="none" stroke="#D0D3D9" stroke-opacity="1" stroke-width="0.5" stroke-linecap="butt"/></g>
+<g id="24-24-hover"><rect x="0" y="277" width="24" height="24" fill="none"/><circle cx="12" cy="289" r="11.75" fill="#F7F8FA"/><circle cx="12" cy="289" r="11.75" fill="none" stroke="#D0D3D9" stroke-opacity="1" stroke-width="0.5" stroke-linecap="butt"/></g>
+<g id="24-24-pressed"><rect x="0" y="302" width="24" height="24" fill="none"/><circle cx="12" cy="314" r="11.75" fill="#E7E9ED"/><circle cx="12" cy="314" r="11.75" fill="none" stroke="#D0D3D9" stroke-opacity="1" stroke-width="0.5" stroke-linecap="butt"/></g>
+<g id="24-24-focus"><rect x="0" y="327" width="24" height="24" fill="none"/><circle cx="12" cy="339" r="11" fill="#FFFFFF"/><circle cx="12" cy="339" r="11" fill="none" stroke="#2F6FEB" stroke-opacity="0.45" stroke-width="2" stroke-linecap="butt"/></g>
+</svg>

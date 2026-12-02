@@ -1,0 +1,14 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Name": "Cupertino" }],
+        "Category": "Utilities",
+        "Description": "Menu bar magnifier that opens KRunner, like Spotlight",
+        "Icon": "search",
+        "Id": "org.cupertino.spotlight",
+        "License": "GPL-2.0-or-later",
+        "Name": "Spotlight",
+        "Version": "1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

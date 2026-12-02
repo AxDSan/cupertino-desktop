@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Cupertino-Light
+Comment=macOS-style light GTK theme
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=Cupertino-Light
+IconTheme=Cupertino
+CursorTheme=Cupertino-cursors

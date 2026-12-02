@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="106" viewBox="0 0 14 106">
+<defs>
+
+</defs>
+<g id="hint-size"><rect x="0" y="0" width="14" height="14" fill="none"/></g>
+<g id="normal"><rect x="0" y="15" width="14" height="14" fill="none"/><circle cx="7" cy="22" r="6.5" fill="#FFFFFF"/><circle cx="7" cy="22" r="6.5" fill="none" stroke="#BFC3CA" stroke-opacity="1" stroke-width="0.5" stroke-linecap="butt"/></g>
+<g id="hover"><rect x="0" y="30" width="14" height="14" fill="none"/><circle cx="7" cy="37" r="6.5" fill="#F7F8FA"/><circle cx="7" cy="37" r="6.5" fill="none" stroke="#BFC3CA" stroke-opacity="1" stroke-width="0.5" stroke-linecap="butt"/></g>
+<g id="focus"><rect x="0" y="45" width="14" height="14" fill="none"/><circle cx="7" cy="52" r="6" fill="none" stroke="#2F6FEB" stroke-opacity="0.45" stroke-width="2" stroke-linecap="butt"/></g>
+<g id="checked"><rect x="0" y="60" width="14" height="14" fill="none"/><circle cx="7" cy="67" r="6.5" fill="#2F6FEB"/></g>
+<g id="symbol"><rect x="0" y="75" width="14" height="14" fill="none"/><circle cx="7" cy="82" r="2.5" fill="#FFFFFF"/></g>
+<g id="shadow"><rect x="0" y="90" width="14" height="14" fill="none"/><circle cx="7" cy="97.5" r="6.5" fill="#000000" fill-opacity="0.1"/></g>
+</svg>

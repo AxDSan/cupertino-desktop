@@ -1,0 +1,23 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Cupertino"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Control Center menu-bar item: Wi-Fi, Focus, Brightness, Keyboard brightness, Sound, Now Playing and system toggles.",
+        "Icon": "preferences-system",
+        "Id": "org.cupertino.controlcenter",
+        "License": "GPL-2.0-or-later",
+        "Name": "Control Center",
+        "ServiceTypes": [
+            "Plasma/Applet"
+        ],
+        "Version": "2.0.0",
+        "Website": ""
+    },
+    "X-Plasma-MainScript": "ui/main.qml",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

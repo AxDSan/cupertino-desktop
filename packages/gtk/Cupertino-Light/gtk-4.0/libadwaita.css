@@ -1,0 +1,52 @@
+@define-color accent_color #2F6FEB;
+@define-color accent_bg_color #2F6FEB;
+@define-color accent_fg_color #ffffff;
+@define-color destructive_color #E5484D;
+@define-color destructive_bg_color #E5484D;
+@define-color destructive_fg_color #ffffff;
+@define-color success_color #30A46C;
+@define-color success_bg_color #30A46C;
+@define-color success_fg_color #ffffff;
+@define-color warning_color #F5A524;
+@define-color warning_bg_color #F5A524;
+@define-color warning_fg_color #1F2328;
+@define-color error_color #E5484D;
+@define-color error_bg_color #E5484D;
+@define-color error_fg_color #ffffff;
+@define-color window_bg_color #F6F7F8;
+@define-color window_fg_color #1F2328;
+@define-color view_bg_color #FFFFFF;
+@define-color view_fg_color #1F2328;
+@define-color headerbar_bg_color #ECEDEF;
+@define-color headerbar_fg_color #1F2328;
+@define-color headerbar_border_color rgba(0,0,0,.10);
+@define-color headerbar_backdrop_color #ECEDEF;
+@define-color headerbar_shade_color rgba(0,0,0,.10);
+@define-color card_bg_color #FFFFFF;
+@define-color card_fg_color #1F2328;
+@define-color card_shade_color rgba(0,0,0,.10);
+@define-color dialog_bg_color #FFFFFF;
+@define-color dialog_fg_color #1F2328;
+@define-color popover_bg_color #FFFFFF;
+@define-color popover_fg_color #1F2328;
+@define-color sidebar_bg_color #EEF0F3;
+@define-color sidebar_fg_color #1F2328;
+@define-color sidebar_backdrop_color #EEF0F3;
+@define-color sidebar_border_color rgba(0,0,0,.10);
+@define-color shade_color rgba(0,0,0,.10);
+@define-color scrollbar_outline_color rgba(255,255,255,.5);
+
+windowcontrols > button {
+  min-width: 20px; min-height: 20px; margin: 0 1px; padding: 0; border: none; box-shadow: none;
+  background-color: transparent; background-repeat: no-repeat; background-position: center;
+  background-size: 20px 20px; -gtk-icon-source: none;
+}
+windowcontrols > button.close { background-image: url("../assets/wc-close-idle.svg"); }
+headerbar:hover windowcontrols > button.close, windowcontrols > button.close:hover, windowcontrols > button.close:active { background-image: url("../assets/wc-close-hover.svg"); }
+window:backdrop windowcontrols > button.close, headerbar:backdrop windowcontrols > button.close { background-image: url("../assets/wc-close-inactive.svg"); }
+windowcontrols > button.minimize { background-image: url("../assets/wc-minimize-idle.svg"); }
+headerbar:hover windowcontrols > button.minimize, windowcontrols > button.minimize:hover, windowcontrols > button.minimize:active { background-image: url("../assets/wc-minimize-hover.svg"); }
+window:backdrop windowcontrols > button.minimize, headerbar:backdrop windowcontrols > button.minimize { background-image: url("../assets/wc-minimize-inactive.svg"); }
+windowcontrols > button.maximize { background-image: url("../assets/wc-maximize-idle.svg"); }
+headerbar:hover windowcontrols > button.maximize, windowcontrols > button.maximize:hover, windowcontrols > button.maximize:active { background-image: url("../assets/wc-maximize-hover.svg"); }
+window:backdrop windowcontrols > button.maximize, headerbar:backdrop windowcontrols > button.maximize { background-image: url("../assets/wc-maximize-inactive.svg"); }

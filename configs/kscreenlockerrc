@@ -1,0 +1,7 @@
+[Daemon]
+LockOnResume=false
+Timeout=30
+
+[Greeter][Wallpaper][org.kde.image][General]
+Image=file://__HOME__/.local/share/wallpapers/CupertinoKit
+PreviewImage=/home/macos/.local/share/wallpapers/MacSequoia-Light/

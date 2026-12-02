@@ -1,0 +1,21 @@
+[Common]
+OutlineCloseButton=true
+OutlineEnabled=false
+OutlineIntensity=OutlineOff
+RoundedCorners=false
+
+[Style]
+MenuOpacity=40
+
+[Windeco]
+ButtonSize=ButtonLarge
+DrawBackgroundGradient=true
+DrawBorderOnMaximizedWindows=true
+
+[Windeco Exception 0]
+BorderSize=0
+Enabled=true
+ExceptionPattern=firefox.exe
+ExceptionType=0
+HideTitleBar=true
+Mask=0
